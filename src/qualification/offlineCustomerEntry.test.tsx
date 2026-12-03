@@ -24,7 +24,7 @@ it.each(Object.entries(contract.cases))('renders actual offline-runtime contract
   if(name==='free'){
     expect(screen.getByText(/Offline booster/)).toBeTruthy();
     expect(screen.queryByRole('link')).toBeNull();
-    expect(document.body.textContent).not.toContain('Synthetic Shop');
+    expect(screen.getByText('Synthetic Shop')).toBeTruthy();
   }
   if(name==='premium')expect(screen.getByRole('link',{name:'Synthetic Shop'}).getAttribute('href')).toBe('https://retailer.invalid/product');
   if(name==='canonical_revoked')expect(screen.queryByText(/Offline booster/)).toBeNull();

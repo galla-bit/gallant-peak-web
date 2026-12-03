@@ -30,9 +30,9 @@ class PinnedContractTests(unittest.TestCase):
     reference = tools_dir/'fixtures/customer-runtime-backend-reference.json'
     expected = {
         'repository':'galla-bit/GallantDiscoveries',
-        'commit':'1deadf11149ae773f8efda7a69895d0b67c19fd5',
+        'commit':'53c18e506272c37d9be4dc5e89139caf0d8ed987',
         'path':'tests/customer_runtime/fixtures/customer-runtime-http.json',
-        'canonical_sha256':'f48c3cbc5ab73f381d50773525c5fe72bdc322d294de2e1ecba0df965d4845f1',
+        'canonical_sha256':'615a74df75e3b11d0be3fc3085ef0fcaad7e3572bd3ab9378d5c517637b18c2f',
     }
 
     def invoke(self, fixture, reference):

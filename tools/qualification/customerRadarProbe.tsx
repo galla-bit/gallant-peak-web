@@ -2,7 +2,7 @@
 import {loadCustomerSession} from '../../src/membership/customerSession';
 
 type Offer={name:string;url:string;observed_at:string;availability:'in_stock'};
-type Item={game:string;product:string;in_stock_retailer_count:number;retailers?:Offer[]};
+type Item={game:string;product:string;in_stock_retailer_count:number;retailers?:Offer[];retailer_names?:string[]};
 export type ProbeResult={status:'denied'|'unavailable'}|{status:'ready';tier:'free'|'premium';items:Item[]};
 function object(value:unknown):value is Record<string,unknown>{return !!value&&typeof value==='object'&&!Array.isArray(value);}
 function keys(value:Record<string,unknown>,allowed:string[]){return Object.keys(value).sort().join('|')===[...allowed].sort().join('|');}
@@ -15,9 +15,11 @@ function offer(value:unknown):value is Offer{
 function items(payload:unknown,premium:boolean):Item[]|null{
   if(!object(payload)||!keys(payload,['schema_version','items'])||payload.schema_version!==2||!Array.isArray(payload.items))return null;
   for(const item of payload.items){
-    if(!object(item)||!keys(item,premium?['game','product','in_stock_retailer_count','retailers']:['game','product','in_stock_retailer_count'])
+    if(!object(item)||!keys(item,premium?['game','product','in_stock_retailer_count','retailers']:['game','product','in_stock_retailer_count','retailer_names'])
       ||!text(item.game)||!text(item.product)||!Number.isSafeInteger(item.in_stock_retailer_count)||Number(item.in_stock_retailer_count)<0)return null;
     if(premium&&(!Array.isArray(item.retailers)||!item.retailers.every(offer)||item.retailers.length!==item.in_stock_retailer_count))return null;
+    if(!premium&&(!Array.isArray(item.retailer_names)||!item.retailer_names.every(text)
+      ||item.retailer_names.length!==item.in_stock_retailer_count))return null;
   }
   return payload.items as Item[];
 }
@@ -37,6 +39,7 @@ export function QualificationRadar({result}:{result:ProbeResult}){
   if(result.status!=='ready')return <p role="status">{result.status==='denied'?'Sign in required':'Radar unavailable'}</p>;
   return <section aria-label="Qualification Radar"><ul>{result.items.map((item,i)=><li key={i}>
     {item.product}: {item.in_stock_retailer_count}
+    {result.tier==='free'&&item.retailer_names?.map((name,n)=><span key={n}> {name}</span>)}
     {result.tier==='premium'&&item.retailers?.map((r,n)=><a key={n} href={r.url}>{r.name}</a>)}
   </li>)}</ul></section>;
 }

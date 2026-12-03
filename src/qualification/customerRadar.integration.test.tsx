@@ -33,7 +33,9 @@ it.each(Object.entries(contract.cases))('consumes backend mock identity/account/
       credentials:'include',cache:'no-store',headers:{Accept:'application/json'}});
     if(!premium){
       expect(screen.queryByRole('link')).toBeNull();
-      expect(document.body.textContent).not.toContain('Shared display name');
+      for (const item of result.status==='ready'?result.items:[]) {
+        expect(item.retailer_names).toHaveLength(item.in_stock_retailer_count);
+      }
       expect(JSON.stringify(result)).not.toContain('retailers');
       expect(JSON.stringify(result)).not.toContain('retailer_id');
     }
@@ -42,13 +44,26 @@ it.each(Object.entries(contract.cases))('consumes backend mock identity/account/
   }
 });
 
-it.each(['premium_payload','extra_identity','unknown_schema','negative_count','unsafe_url','missing_privacy','membership_race'])('withholds untrusted transport mutation: %s',async mutation=>{
+it('renders a Free retailer name as text and never as a link',async()=>{
+  const entries=structuredClone(contract.cases.free);
+  const item=(entries.free.body as {items:Record<string,unknown>[]}).items[0];
+  item.in_stock_retailer_count=1;
+  item.retailer_names=['Names Only TCG'];
+  const result=await loadQualifiedRadar(transport(entries));
+  render(<QualificationRadar result={result}/>);
+  expect(screen.getByText('Names Only TCG')).toBeTruthy();
+  expect(screen.queryByRole('link')).toBeNull();
+});
+
+it.each(['premium_payload','extra_identity','unknown_schema','negative_count','name_count_mismatch','name_offer_object','unsafe_url','missing_privacy','membership_race'])('withholds untrusted transport mutation: %s',async mutation=>{
   const source=structuredClone(mutation==='unsafe_url'?contract.cases.premium:contract.cases.free);
   const payload=source.free.body as {schema_version:number;items:Record<string,unknown>[]};
-  if(mutation==='premium_payload') source.free.body=structuredClone(contract.cases.premium.member.body);
+  if(mutation==='premium_payload') (source.free as Exchange).body=structuredClone(contract.cases.premium.member.body);
   if(mutation==='extra_identity') payload.items[0].retailer_id='hidden-retailer';
   if(mutation==='unknown_schema') payload.schema_version=99;
   if(mutation==='negative_count') payload.items[0].in_stock_retailer_count=-1;
+  if(mutation==='name_count_mismatch') payload.items[0].retailer_names=[];
+  if(mutation==='name_offer_object') payload.items[0].retailer_names=[{name:'Store',url:'https://example.invalid'}];
   if(mutation==='missing_privacy') source.free.cache_control='public';
   if(mutation==='membership_race') source.free.status=403;
   if(mutation==='unsafe_url'){

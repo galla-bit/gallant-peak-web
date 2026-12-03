@@ -59,72 +59,155 @@
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic boundary"
+              "product": "Synthetic boundary",
+              "retailer_names": [
+                "Renamed retailer"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic collision"
+              "product": "Synthetic collision",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p0"
+              "product": "Synthetic p0",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p1"
+              "product": "Synthetic p1",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p10"
+              "product": "Synthetic p10",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p11"
+              "product": "Synthetic p11",
+              "retailer_names": [
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p2"
+              "product": "Synthetic p2",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic p3"
+              "product": "Synthetic p3",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic p4"
+              "product": "Synthetic p4",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p5"
+              "product": "Synthetic p5",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 3,
-              "product": "Synthetic p6"
+              "product": "Synthetic p6",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p7"
+              "product": "Synthetic p7",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p8"
+              "product": "Synthetic p8",
+              "retailer_names": [
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p9"
+              "product": "Synthetic p9",
+              "retailer_names": [
+                "Shared display name"
+              ]
             }
           ],
           "schema_version": 2
@@ -158,72 +241,155 @@
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic boundary"
+              "product": "Synthetic boundary",
+              "retailer_names": [
+                "Renamed retailer"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic collision"
+              "product": "Synthetic collision",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p0"
+              "product": "Synthetic p0",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p1"
+              "product": "Synthetic p1",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p10"
+              "product": "Synthetic p10",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p11"
+              "product": "Synthetic p11",
+              "retailer_names": [
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p2"
+              "product": "Synthetic p2",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic p3"
+              "product": "Synthetic p3",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic p4"
+              "product": "Synthetic p4",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p5"
+              "product": "Synthetic p5",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 3,
-              "product": "Synthetic p6"
+              "product": "Synthetic p6",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p7"
+              "product": "Synthetic p7",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p8"
+              "product": "Synthetic p8",
+              "retailer_names": [
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p9"
+              "product": "Synthetic p9",
+              "retailer_names": [
+                "Shared display name"
+              ]
             }
           ],
           "schema_version": 2
@@ -257,72 +423,155 @@
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic boundary"
+              "product": "Synthetic boundary",
+              "retailer_names": [
+                "Renamed retailer"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic collision"
+              "product": "Synthetic collision",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p0"
+              "product": "Synthetic p0",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p1"
+              "product": "Synthetic p1",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p10"
+              "product": "Synthetic p10",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p11"
+              "product": "Synthetic p11",
+              "retailer_names": [
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p2"
+              "product": "Synthetic p2",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic p3"
+              "product": "Synthetic p3",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic p4"
+              "product": "Synthetic p4",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p5"
+              "product": "Synthetic p5",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 3,
-              "product": "Synthetic p6"
+              "product": "Synthetic p6",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p7"
+              "product": "Synthetic p7",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p8"
+              "product": "Synthetic p8",
+              "retailer_names": [
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p9"
+              "product": "Synthetic p9",
+              "retailer_names": [
+                "Shared display name"
+              ]
             }
           ],
           "schema_version": 2
@@ -808,72 +1057,155 @@
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic boundary"
+              "product": "Synthetic boundary",
+              "retailer_names": [
+                "Renamed retailer"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic collision"
+              "product": "Synthetic collision",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p0"
+              "product": "Synthetic p0",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p1"
+              "product": "Synthetic p1",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p10"
+              "product": "Synthetic p10",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p11"
+              "product": "Synthetic p11",
+              "retailer_names": [
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
-              "product": "Synthetic p2"
+              "product": "Synthetic p2",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic p3"
+              "product": "Synthetic p3",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
-              "product": "Synthetic p4"
+              "product": "Synthetic p4",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p5"
+              "product": "Synthetic p5",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 3,
-              "product": "Synthetic p6"
+              "product": "Synthetic p6",
+              "retailer_names": [
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
-              "product": "Synthetic p7"
+              "product": "Synthetic p7",
+              "retailer_names": [
+                "Renamed retailer",
+                "Shared display name",
+                "Shared display name",
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p8"
+              "product": "Synthetic p8",
+              "retailer_names": [
+                "Shared display name"
+              ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
-              "product": "Synthetic p9"
+              "product": "Synthetic p9",
+              "retailer_names": [
+                "Shared display name"
+              ]
             }
           ],
           "schema_version": 2
