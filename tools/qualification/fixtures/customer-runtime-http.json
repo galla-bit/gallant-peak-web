@@ -63,8 +63,11 @@
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Offline booster",
-              "retailer_names": [
-                "Synthetic Shop"
+              "retailer_links": [
+                {
+                  "name": "Synthetic Shop",
+                  "url": "https://retailer.invalid/product"
+                }
               ]
             }
           ],
@@ -100,8 +103,11 @@
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Offline booster",
-              "retailer_names": [
-                "Synthetic Shop"
+              "retailer_links": [
+                {
+                  "name": "Synthetic Shop",
+                  "url": "https://retailer.invalid/product"
+                }
               ]
             }
           ],

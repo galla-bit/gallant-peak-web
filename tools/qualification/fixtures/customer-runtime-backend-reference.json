@@ -1,6 +1,6 @@
 {
   "repository": "galla-bit/GallantDiscoveries",
-  "commit": "53c18e506272c37d9be4dc5e89139caf0d8ed987",
+  "commit": "d8751b6d110301b2afadbe45d14e7f8be7f68501",
   "path": "tests/customer_runtime/fixtures/customer-runtime-http.json",
-  "canonical_sha256": "615a74df75e3b11d0be3fc3085ef0fcaad7e3572bd3ab9378d5c517637b18c2f"
+  "canonical_sha256": "b85dde6dd46f123934c932eab4c089b6b0310a821535d1c1a70bd1ba26c945fa"
 }

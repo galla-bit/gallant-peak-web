@@ -9,7 +9,7 @@ from check_customer_contract import _load
 
 PROVENANCE = {
     'repository': 'galla-bit/GallantDiscoveries',
-    'commit': '53c18e506272c37d9be4dc5e89139caf0d8ed987',
+    'commit': 'd8751b6d110301b2afadbe45d14e7f8be7f68501',
     'path': 'tests/customer_runtime/fixtures/customer-runtime-http.json',
 }
 

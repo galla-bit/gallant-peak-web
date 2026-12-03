@@ -60,153 +60,318 @@
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic boundary",
-              "retailer_names": [
-                "Renamed retailer"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/boundary"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic collision",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r0/collision"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/collision"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p0",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p0"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p1",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r7/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p1"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p10",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r0/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p10"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p11",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p11"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p2",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r7/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p2"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic p3",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p3"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p3"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic p4",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p4"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p4"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p5",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p5"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 3,
               "product": "Synthetic p6",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p6"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p6"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p6"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p7",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p7"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p8",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p8"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p9",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p9"
+                }
               ]
             }
           ],
@@ -242,153 +407,318 @@
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic boundary",
-              "retailer_names": [
-                "Renamed retailer"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/boundary"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic collision",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r0/collision"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/collision"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p0",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p0"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p1",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r7/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p1"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p10",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r0/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p10"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p11",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p11"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p2",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r7/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p2"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic p3",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p3"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p3"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic p4",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p4"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p4"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p5",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p5"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 3,
               "product": "Synthetic p6",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p6"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p6"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p6"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p7",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p7"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p8",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p8"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p9",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p9"
+                }
               ]
             }
           ],
@@ -424,153 +754,318 @@
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic boundary",
-              "retailer_names": [
-                "Renamed retailer"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/boundary"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic collision",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r0/collision"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/collision"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p0",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p0"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p1",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r7/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p1"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p10",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r0/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p10"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p11",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p11"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p2",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r7/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p2"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic p3",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p3"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p3"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic p4",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p4"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p4"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p5",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p5"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 3,
               "product": "Synthetic p6",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p6"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p6"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p6"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p7",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p7"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p8",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p8"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p9",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p9"
+                }
               ]
             }
           ],
@@ -1058,153 +1553,318 @@
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic boundary",
-              "retailer_names": [
-                "Renamed retailer"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/boundary"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic collision",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r0/collision"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/collision"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p0",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p0"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p0"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p1",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r7/p1"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p1"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p10",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r0/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p10"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p10"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p11",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p11"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 10,
               "product": "Synthetic p2",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r7/p2"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p2"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic p3",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r1/p3"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r6/p3"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 2,
               "product": "Synthetic p4",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p4"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p4"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p5",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r4/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r5/p5"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r8/p5"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 3,
               "product": "Synthetic p6",
-              "retailer_names": [
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p6"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r2/p6"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p6"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 4,
               "product": "Synthetic p7",
-              "retailer_names": [
-                "Renamed retailer",
-                "Shared display name",
-                "Shared display name",
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Renamed retailer",
+                  "url": "https://example.invalid/r0/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r11/p7"
+                },
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r9/p7"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p8",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r3/p8"
+                }
               ]
             },
             {
               "game": "Pokemon",
               "in_stock_retailer_count": 1,
               "product": "Synthetic p9",
-              "retailer_names": [
-                "Shared display name"
+              "retailer_links": [
+                {
+                  "name": "Shared display name",
+                  "url": "https://example.invalid/r10/p9"
+                }
               ]
             }
           ],

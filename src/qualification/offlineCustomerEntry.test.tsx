@@ -23,10 +23,14 @@ it.each(Object.entries(contract.cases))('renders actual offline-runtime contract
   if(name==='anonymous')expect(screen.getByRole('status').textContent).toContain('Sign in');
   if(name==='free'){
     expect(screen.getByText(/Offline booster/)).toBeTruthy();
-    expect(screen.queryByRole('link')).toBeNull();
-    expect(screen.getByText('Synthetic Shop')).toBeTruthy();
+    const link=screen.getByRole('link',{name:'Synthetic Shop'});
+    expect(new URL(link.getAttribute('href')!).searchParams.get('utm_content')).toBe('free');
   }
-  if(name==='premium')expect(screen.getByRole('link',{name:'Synthetic Shop'}).getAttribute('href')).toBe('https://retailer.invalid/product');
+  if(name==='premium'){
+    const url=new URL(screen.getByRole('link',{name:'Synthetic Shop'}).getAttribute('href')!);
+    expect(url.origin+url.pathname).toBe('https://retailer.invalid/product');
+    expect(url.searchParams.get('utm_content')).toBe('premium');
+  }
   if(name==='canonical_revoked')expect(screen.queryByText(/Offline booster/)).toBeNull();
 });
 
