@@ -16,3 +16,19 @@ describe('Phase 1 public contact', () => {
     expect(html).not.toContain('CONTACT ENDPOINT');
   });
 });
+
+describe('Phase 1 collectibles catalogue', () => {
+  it('shows owner stock as enquiry-only, without live checkout claims', () => {
+    const html = renderToStaticMarkup(
+      <MemoryRouter initialEntries={['/shop']}><App /></MemoryRouter>,
+    );
+    expect(html).toContain('Pokémon 30th Celebrations Elite Trainer Box');
+    expect(html).toContain('Pokémon Delta Reign Booster Bundle');
+    expect(html).toContain('Santa Cruz × Pokémon Skateboard');
+    expect(html).toContain('NZ$650 each');
+    expect(html).toContain('Listed quantity: 6');
+    expect(html).toContain('NO ONLINE CHECKOUT OR LIVE STOCK CONFIRMATION');
+    expect(html).toContain('mailto:gallantpeak26@gmail.com?subject=');
+    expect(html).not.toContain('REVIEW BUILD · COMMERCE CONNECTION IN PROGRESS');
+  });
+});
