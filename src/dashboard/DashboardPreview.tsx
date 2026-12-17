@@ -1,0 +1,45 @@
+import {useEffect, useState} from 'react';
+import {Link} from 'react-router-dom';
+
+type Piece={id:string;name:string;price:string;sizes:string;colours:string;notes:string};
+type Drop={id:string;name:string;launchNote:string;pieces:Piece[]};
+const storageKey='gallant-peak-drop-catalog-v1';
+const initialDrop:Drop={id:'first-drop',name:'First Gallant Peak Drop',launchNote:'Launching with the website',pieces:[
+  {id:'white-tee',name:'White heavyweight tee',price:'80',sizes:'',colours:'White',notes:'Finished design · HTV front-right slogan and back artwork'},
+  {id:'hoodie',name:'Hoodie',price:'',sizes:'',colours:'',notes:''},
+  {id:'track-pants',name:'Track pants',price:'',sizes:'',colours:'',notes:''},
+  {id:'bomber-jacket',name:'Bomber jacket',price:'',sizes:'',colours:'',notes:''},
+]};
+const menuGroups:{id:string;title:string;entries:{id:string;title:string}[]}[]=[
+  {id:'website',title:'Website',entries:[{id:'drops',title:'Upcoming drops'},{id:'products',title:'Products & stock'},{id:'collections',title:'Collections'},{id:'content',title:'Pages & media'}]},
+  {id:'system',title:'System',entries:[{id:'access',title:'Access & settings'},{id:'shipping',title:'Shipping & pickup'},{id:'features',title:'Feature switches'}]},
+  {id:'app',title:'App',entries:[{id:'tcg',title:'TCG Hunt'},{id:'notifications',title:'Notifications'},{id:'mobile',title:'Mobile app'}]},
+];
+function readDraft():Drop[]{try{const value=JSON.parse(localStorage.getItem(storageKey)||'null');if(Array.isArray(value)&&value.length&&value.every(d=>typeof d.id==='string'&&typeof d.name==='string'&&Array.isArray(d.pieces)))return value}catch{}return [initialDrop]}
+function freshId(){return Math.random().toString(36).slice(2,10)}
+export function DashboardPreview(){
+  const [drops,setDrops]=useState<Drop[]>(readDraft);
+  const [selectedDrop,setSelectedDrop]=useState('first-drop');
+  const [group,setGroup]=useState('website');
+  const [section,setSection]=useState('drops');
+  const [saveState,setSaveState]=useState('Saved on this device');
+  useEffect(()=>{try{localStorage.setItem(storageKey,JSON.stringify(drops));setSaveState('Saved on this device')}catch{setSaveState('Browser storage unavailable — download a copy of your draft')}},[drops]);
+  const current=drops.find(d=>d.id===selectedDrop)??drops[0];
+  const updateDrop=(patch:Partial<Drop>)=>setDrops(all=>all.map(d=>d.id===current.id?{...d,...patch}:d));
+  const updatePiece=(id:string,patch:Partial<Piece>)=>updateDrop({pieces:current.pieces.map(piece=>piece.id===id?{...piece,...patch}:piece)});
+  const addDrop=()=>{const id=freshId();setDrops(all=>[...all,{id,name:'New drop',launchNote:'Launch date to be confirmed',pieces:[]}]);setSelectedDrop(id);setGroup('website');setSection('drops')};
+  const addPiece=()=>updateDrop({pieces:[...current.pieces,{id:freshId(),name:'New item',price:'',sizes:'',colours:'',notes:''}]});
+  const download=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(drops,null,2)],{type:'application/json'}));const link=document.createElement('a');link.href=url;link.download='gallant-peak-upcoming-drops.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+  const activeTitle=menuGroups.flatMap(item=>item.entries).find(item=>item.id===section)?.title;
+  return <main id="main-content" tabIndex={-1} className="admin dashboard">
+    <div className="eyebrow">GALLANT PEAK CONTROL</div><h1>DASHBOARD</h1>
+    <div className="warning"><b>PREVIEW WORKSPACE · LOCAL DRAFT</b><p>There is no production sign-in or server save yet. Catalog edits stay in this browser on this device. Download a copy before changing browsers or clearing site data. Nothing here publishes products or opens orders.</p></div>
+    <div className="dashboard-layout"><aside className="dashboard-menu" aria-label="Dashboard menus">{menuGroups.map(menu=><div className="dashboard-group" key={menu.id}><button type="button" className={group===menu.id?'selected':''} onClick={()=>{setGroup(menu.id);setSection(menu.entries[0].id)}}>{menu.title}<span aria-hidden="true">↗</span></button>{group===menu.id&&<div className="dashboard-submenu">{menu.entries.map(entry=><button type="button" key={entry.id} className={section===entry.id?'selected':''} onClick={()=>setSection(entry.id)}>{entry.title}</button>)}</div>}</div>)}<Link to="/">← Return to site</Link></aside>
+    <section className="dashboard-content" aria-label={activeTitle}>{section==='drops'?<><div className="dashboard-heading"><div><div className="eyebrow">WEBSITE / UPCOMING DROPS</div><h2>DROP CATALOG</h2><p>Build the upcoming range here. Sizes, colours and prices can be filled in as they are confirmed.</p></div><button type="button" onClick={addDrop}>+ New drop</button></div>
+      <div className="dashboard-tools"><label>SELECT DROP<select value={current.id} onChange={e=>setSelectedDrop(e.target.value)}>{drops.map(d=><option key={d.id} value={d.id}>{d.name}</option>)}</select></label><span role="status">{saveState}</span><button type="button" onClick={download}>Download draft JSON</button></div>
+      <div className="drop-fields"><label>DROP NAME<input value={current.name} onChange={e=>updateDrop({name:e.target.value})}/></label><label>LAUNCH NOTE<input value={current.launchNote} onChange={e=>updateDrop({launchNote:e.target.value})}/></label></div>
+      <div className="dashboard-heading"><div><h3>PIECES <small>{current.pieces.length}</small></h3><p>Only confirmed details need to be entered now.</p></div><button type="button" onClick={addPiece}>+ Add item</button></div>
+      <div className="drop-pieces">{current.pieces.map((piece,index)=><article className="drop-piece" key={piece.id}><div className="drop-piece-number">ITEM {String(index+1).padStart(2,'0')}</div><div className="drop-piece-fields"><label>NAME<input value={piece.name} onChange={e=>updatePiece(piece.id,{name:e.target.value})}/></label><label>PRICE · NZD<input type="number" min="0" step="0.01" value={piece.price} placeholder="To confirm" onChange={e=>updatePiece(piece.id,{price:e.target.value})}/></label><label>SIZES<input value={piece.sizes} placeholder="To confirm" onChange={e=>updatePiece(piece.id,{sizes:e.target.value})}/></label><label>COLOURS<input value={piece.colours} placeholder="To confirm" onChange={e=>updatePiece(piece.id,{colours:e.target.value})}/></label><label className="wide-field">NOTES<textarea value={piece.notes} placeholder="Artwork, material or production details" onChange={e=>updatePiece(piece.id,{notes:e.target.value})}/></label></div></article>)}</div>
+    </>:<div className="dashboard-placeholder"><div className="eyebrow">{group.toUpperCase()}</div><h2>{activeTitle}</h2><p>This dashboard area is reserved for a future connected editor. Upcoming drops can be drafted in Website now.</p></div>}</section></div>
+  </main>
+}
