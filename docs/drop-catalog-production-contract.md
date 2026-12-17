@@ -1,6 +1,6 @@
 # Gallant Peak drop catalog: production save and approval
 
-Status: implementation contract, **not deployed**. The current `#/admin` is a public static preview on GitHub Pages; its local browser draft is not an authenticated service. No approval action may be enabled until this contract is implemented and qualified on an HTTPS server.
+Status: implementation contract, **not deployed**. Current approved target scope: Website Shop catalog and its Latest Drops tab. Discord Shop announcements will be configured after the owner creates a dedicated webhook; it is not a current approval destination. The current `#/admin` is a public static preview on GitHub Pages; its local browser draft is not an authenticated service. No approval action may be enabled until this contract is implemented and qualified on an HTTPS server.
 
 ## Owner flow
 
@@ -24,7 +24,7 @@ Only server-side code can call Discord webhooks or future shop/app connectors. W
 ## Destination boundaries
 
 - Website Shop: publish an approved public projection when the website launch gate is open. Pending sizes/colours remain unpublished or clearly unavailable. Checkout remains independently gated.
-- Discord: send one approved announcement to a configured Gallant Peak announcements channel. Use a server-owned webhook or bot, acknowledgement, rate-limit handling and idempotency. Do not reuse the TCG qualification review webhook.
+- Discord (later): send one approved announcement to the dedicated Shop webhook after it is created and verified. Never request or paste the webhook URL in public source or chat. Send one approved announcement to a configured Gallant Peak announcements channel. Use a server-owned webhook or bot, acknowledgement, rate-limit handling and idempotency. Do not reuse the TCG qualification review webhook.
 - App/TCG Hunt, Shopify and other destinations: add only after the target and its authorization/publishing contract are explicitly identified. A destination is shown in the confirmation dialog only when configured and verified.
 
 ## Deployment prerequisites
