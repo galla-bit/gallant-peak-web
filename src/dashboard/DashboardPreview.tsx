@@ -1,4 +1,4 @@
-import {useEffect, useState} from 'react';
+import {useEffect, useRef, useState} from 'react';
 import {Link} from 'react-router-dom';
 
 type Piece={id:string;name:string;price:string;sizes:string;colours:string;notes:string};
@@ -15,14 +15,33 @@ const menuGroups:{id:string;title:string;entries:{id:string;title:string}[]}[]=[
   {id:'system',title:'System',entries:[{id:'access',title:'Access & settings'},{id:'shipping',title:'Shipping & pickup'},{id:'features',title:'Feature switches'}]},
   {id:'app',title:'App',entries:[{id:'tcg',title:'TCG Hunt'},{id:'notifications',title:'Notifications'},{id:'mobile',title:'Mobile app'}]},
 ];
-function readDraft():Drop[]{try{const value=JSON.parse(localStorage.getItem(storageKey)||'null');if(Array.isArray(value)&&value.length&&value.every(d=>typeof d.id==='string'&&typeof d.name==='string'&&Array.isArray(d.pieces)))return value}catch{}return [initialDrop]}
+function readDraft():Drop[]{try{const value=JSON.parse(localStorage.getItem(storageKey)||'null');if(parseCatalogImport(value))return value}catch{}return [initialDrop]}
 function freshId(){return Math.random().toString(36).slice(2,10)}
+export function parseCatalogImport(value:unknown):Drop[]|null{
+  if(!Array.isArray(value)||!value.length||value.length>30)return null;
+  const ids=new Set<string>();
+  const validText=(v:unknown,max:number)=>typeof v==='string'&&v.length<=max;
+  for(const drop of value){
+    if(!drop||typeof drop!=='object'||!validText(drop.id,80)||!drop.id||ids.has(drop.id)||!validText(drop.name,150)||!validText(drop.launchNote,250)||!Array.isArray(drop.pieces)||drop.pieces.length>100)return null;
+    ids.add(drop.id);
+    const pieceIds=new Set<string>();
+    for(const piece of drop.pieces){
+      if(!piece||typeof piece!=='object'||!validText(piece.id,80)||!piece.id||pieceIds.has(piece.id)||!validText(piece.name,150)||!validText(piece.price,30)||!validText(piece.sizes,300)||!validText(piece.colours,300)||!validText(piece.notes,2000))return null;
+      if(piece.price!==''&&(!Number.isFinite(Number(piece.price))||Number(piece.price)<0))return null;
+      pieceIds.add(piece.id);
+    }
+  }
+  return value as Drop[];
+}
 export function DashboardPreview(){
   const [drops,setDrops]=useState<Drop[]>(readDraft);
   const [selectedDrop,setSelectedDrop]=useState('first-drop');
   const [group,setGroup]=useState('website');
   const [section,setSection]=useState('drops');
   const [saveState,setSaveState]=useState('Saved on this device');
+  const [view,setView]=useState<'edit'|'preview'>('edit');
+  const [reviewOpen,setReviewOpen]=useState(false);
+  const fileInput=useRef<HTMLInputElement>(null);
   useEffect(()=>{try{localStorage.setItem(storageKey,JSON.stringify(drops));setSaveState('Saved on this device')}catch{setSaveState('Browser storage unavailable — download a copy of your draft')}},[drops]);
   const current=drops.find(d=>d.id===selectedDrop)??drops[0];
   const updateDrop=(patch:Partial<Drop>)=>setDrops(all=>all.map(d=>d.id===current.id?{...d,...patch}:d));
