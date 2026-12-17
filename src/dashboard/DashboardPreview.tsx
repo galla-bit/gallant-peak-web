@@ -10,11 +10,11 @@ const initialDrop:Drop={id:'first-drop',name:'First Gallant Peak Drop',launchNot
   {id:'track-pants',name:'Track pants',price:'',sizes:'',colours:'',notes:''},
   {id:'bomber-jacket',name:'Bomber jacket',price:'',sizes:'',colours:'',notes:''},
 ]};
-const menuGroups=[
+const menuGroups:{id:string;title:string;entries:{id:string;title:string}[]}[]=[
   {id:'website',title:'Website',entries:[{id:'drops',title:'Upcoming drops'},{id:'products',title:'Products & stock'},{id:'collections',title:'Collections'},{id:'content',title:'Pages & media'}]},
   {id:'system',title:'System',entries:[{id:'access',title:'Access & settings'},{id:'shipping',title:'Shipping & pickup'},{id:'features',title:'Feature switches'}]},
   {id:'app',title:'App',entries:[{id:'tcg',title:'TCG Hunt'},{id:'notifications',title:'Notifications'},{id:'mobile',title:'Mobile app'}]},
-] as const;
+];
 function readDraft():Drop[]{try{const value=JSON.parse(localStorage.getItem(storageKey)||'null');if(Array.isArray(value)&&value.length&&value.every(d=>typeof d.id==='string'&&typeof d.name==='string'&&Array.isArray(d.pieces)))return value}catch{}return [initialDrop]}
 function freshId(){return Math.random().toString(36).slice(2,10)}
 export function DashboardPreview(){
