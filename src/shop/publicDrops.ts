@@ -28,7 +28,8 @@ export function parsePublicDrops(value:unknown):PublishedDrop[]|null{
 export async function loadPublicDrops(signal?:AbortSignal):Promise<PublicDropsResult>{
   if(import.meta.env.VITE_DROP_PUBLIC_FEED_ENABLED!=='true')return {status:'unavailable'};
   try{
-    const response=await fetch('/api/public/v1/drops',{credentials:'omit',cache:'no-store',signal,headers:{Accept:'application/json'}});
+    const endpoint=import.meta.env.VITE_DROP_PUBLIC_FEED_URL||'/api/public/v1/drops';
+    const response=await fetch(endpoint,{credentials:'omit',cache:'no-store',signal,headers:{Accept:'application/json'}});
     if(!response.ok)return {status:'unavailable'};
     const drops=parsePublicDrops(await response.json());
     return drops?{status:'ready',drops}:{status:'unavailable'};
