@@ -78,7 +78,7 @@ export function ManualSaleCatalog({category}:{category:Category}){
     catch(e){setState(e instanceof Error?e.message:'Approval failed')}finally{setBusy(false)}
   };
   return <div className="manual-sale">
-    <div className="eyebrow">{category==='apparel'?'WEBSITE / PRODUCTS & STOCK':'APP / TCG HUNT / MANUAL SALE'}</div>
+    <div className="eyebrow">{category==='apparel'?'WEBSITE / PRODUCTS & STOCK':'WEBSITE / TCG PRODUCTS FOR SALE'}</div>
     <h2>{category==='apparel'?'APPAREL PRODUCTS':'TCG SALE PRODUCTS'}</h2>
     <p>{category==='tcg'?'Gallant Peak-owned sale products are separate from TCG Hunt Radar and automatic retailer updates.':'Review first-drop garments and confirm stock, price and product details.'} This section approval records a manual snapshot; it does not publish products.</p>
     <div className="manual-sale-actions"><span role="status">{state}{approval&&!dirty?' · approved '+new Date(approval.approvedAt).toLocaleString():''}</span><button type="button" onClick={add}>+ Add product</button>{serverEnabled&&<button type="button" disabled={busy||state==='Loading saved catalog'} onClick={()=>void save()}>Save to Cloudflare</button>}<button type="button" onClick={()=>setReview(true)}>Review approval</button></div>
