@@ -1,4 +1,4 @@
-import {json,owner,sameOrigin} from '../../_lib/access.js';
+import {json,shopAdmin,sameOrigin} from '../../_lib/access.js';
 
 const categories={apparel:'sale-apparel',tcg:'sale-tcg'};
 const maxBody=500000;
@@ -19,7 +19,7 @@ export function validSaleProducts(value){
   return true;
 }
 async function authorized(request,env){
-  const actor=await owner(request,env);
+  const actor=await shopAdmin(request,env);
   return actor;
 }
 export async function onRequestGet({request,env}){
