@@ -10,5 +10,5 @@ export async function onRequestGet({request,env}){
   const row=await env.DROPS_DB.prepare('SELECT payload FROM catalog_drafts WHERE id=?').bind('owner-worker-notes').first();
   const all=row?JSON.parse(row.payload):[];
   if(!validOwnerNotes(all))return json(503,{error:'Notes unavailable'});
-  return json(200,{notes:activeNotes(all).filter(note=>note.area===area)});
+  return json(200,{notes:activeNotes(all).filter(note=>note.area===area&&(!note.workerEmail||note.workerEmail.toLowerCase()===role.email))});
 }
