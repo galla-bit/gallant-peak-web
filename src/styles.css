@@ -154,3 +154,9 @@
 .manual-sale-fields label{min-width:0;margin-bottom:12px}
 .manual-sale-fields button{justify-self:start}
 @media(max-width:700px){.manual-sale-list summary{align-items:flex-start;flex-direction:column;gap:6px}.manual-sale-list summary span{text-align:left}.manual-sale-fields{grid-template-columns:1fr}}
+
+/* Refresh is shown only when the protected site runs as an installed Home Screen app. */
+.app-refresh-control{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:40;min-height:48px;padding:10px 16px;border:1px solid #b69d68;border-radius:30px;background:#141414;color:#f1f0eb;box-shadow:0 6px 18px #000a;font:700 13px Inter,Arial,sans-serif;cursor:pointer}
+.app-refresh-control:hover{background:#29251c}
+.app-refresh-control:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:500px){.app-refresh-control{right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}}
