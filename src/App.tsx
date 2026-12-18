@@ -33,7 +33,7 @@ function Story(){return <Layout><main id="main-content" tabIndex={-1} className=
 function Contact(){return <Layout><main id="main-content" tabIndex={-1} className="page"><div className="eyebrow">CONTACT</div><h1>START THE<br/><i>CONVERSATION.</i></h1><p className="wide">General enquiries, Custom work, collaborations and business enquiries will be routed here once the verified contact channels are connected.</p><div className="notice">CONTACT ENDPOINT · CONNECTION PENDING</div></main></Layout>}
 function AppRefreshControl(){
   const {pathname}=useLocation();
-  const standalone=window.matchMedia('(display-mode: standalone)').matches||(navigator as Navigator & {standalone?:boolean}).standalone===true;
+  const standalone=(typeof window.matchMedia==='function'&&window.matchMedia('(display-mode: standalone)').matches)||(navigator as Navigator & {standalone?:boolean}).standalone===true;
   if(import.meta.env.VITE_DROP_ADMIN_ENABLED!=='true'||!standalone)return null;
   const refresh=()=>{
     if(pathname==='/admin'&&!window.confirm('Refresh the app? Save any dashboard changes to Cloudflare first. Unsaved edits may be replaced.'))return;
