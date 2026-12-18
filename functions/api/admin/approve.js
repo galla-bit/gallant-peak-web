@@ -1,6 +1,6 @@
-import {json,owner,sameOrigin,validCatalog} from '../../_lib/access.js';
+import {json,shopAdmin,sameOrigin,validCatalog} from '../../_lib/access.js';
 export async function onRequestPost({request,env}){
-  const actor=await owner(request,env);if(!actor)return json(403,{error:'Owner sign-in required'});
+  const actor=await shopAdmin(request,env);if(!actor)return json(403,{error:'Owner sign-in required'});
   if(!sameOrigin(request))return json(403,{error:'Invalid origin'});
   if(env.ENABLE_DROP_PUBLISH!=='true')return json(503,{error:'Publishing is disabled until launch'});
   if(!env.DROPS_DB)return json(503,{error:'Database not configured'});
