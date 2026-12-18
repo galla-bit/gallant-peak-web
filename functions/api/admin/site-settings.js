@@ -1,4 +1,4 @@
-import {json,owner,sameOrigin} from '../../_lib/access.js';
+import {json,shopAdmin,sameOrigin} from '../../_lib/access.js';
 
 export const kinds={collections:'site-collections','pages-media':'site-pages-media',shipping:'site-shipping'};
 const maxBody=100000;
@@ -16,7 +16,7 @@ export function validRows(rows,kind){
   return true;
 }
 export async function onRequestGet({request,env}){
-  if(!await owner(request,env))return json(403,{error:'Owner sign-in required'});
+  if(!await shopAdmin(request,env))return json(403,{error:'Owner sign-in required'});
   const kind=new URL(request.url).searchParams.get('kind'),id=kinds[kind];
   if(!id)return json(400,{error:'Unknown settings section'});
   if(!env.DROPS_DB)return json(503,{error:'Database not configured'});
@@ -25,7 +25,7 @@ export async function onRequestGet({request,env}){
   return json(200,{kind,revision:row?.revision??0,rows:data?.rows??null,approval:data?.approval??null,updatedAt:row?.updated_at??null});
 }
 export async function onRequestPut({request,env}){
-  const actor=await owner(request,env);if(!actor)return json(403,{error:'Owner sign-in required'});
+  const actor=await shopAdmin(request,env);if(!actor)return json(403,{error:'Owner sign-in required'});
   if(!sameOrigin(request))return json(403,{error:'Invalid origin'});
   const kind=new URL(request.url).searchParams.get('kind'),id=kinds[kind];
   if(!id)return json(400,{error:'Unknown settings section'});
