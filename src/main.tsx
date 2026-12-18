@@ -15,7 +15,7 @@ if (import.meta.env.VITE_DROP_ADMIN_ENABLED === 'true') {
 
   const icon = document.createElement('link');
   icon.rel = 'apple-touch-icon';
-  icon.href = `${import.meta.env.BASE_URL}control-artwork-icon.png`;
+  icon.href = `${import.meta.env.BASE_URL}control-artwork-icon-v2.png`;
   document.head.appendChild(icon);
 
   const capable = document.createElement('meta');
