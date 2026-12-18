@@ -1,7 +1,7 @@
-import {json,owner} from '../../_lib/access.js';
+import {json,operator} from '../../_lib/access.js';
 
 export async function onRequestGet({request,env}){
-  const actor=await owner(request,env);
-  if(!actor)return json(403,{error:'Owner sign-in required'});
-  return json(200,{email:actor,storageConfigured:!!env.DROPS_DB,authMethod:'Cloudflare Access email code',twoFactorConfigured:false});
+  const actor=await operator(request,env);
+  if(!actor)return json(403,{error:'Operator sign-in required'});
+  return json(200,{email:actor.email,roles:{owner:actor.owner,shop:actor.shop,discoveries:actor.discoveries},ownerEmails:actor.owner?(env.OWNER_EMAILS||'').split(',').map(v=>v.trim()).filter(Boolean):undefined,storageConfigured:!!env.DROPS_DB,authMethod:'Cloudflare Access email code',twoFactorConfigured:false});
 }
