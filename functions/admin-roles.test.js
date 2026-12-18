@@ -30,7 +30,7 @@ describe('admin role separation',()=>{
     expect(validWatchDrafts([{...w,intervalMinutes:0}])).toBe(false);
   });
   it('keeps named worker notes and activity owner only',async()=>{
-    const note={id:'n1',workerName:'Worker',area:'shop',targetType:'product',targetId:'30th-etb',note:'Prepare stock review',updatedAt:'2026-12-19T00:00:00Z'};
+    const note={id:'n1',workerName:'Worker',workerEmail:'worker@example.com',area:'shop',targetType:'product',targetId:'30th-etb',note:'Prepare stock review',updatedAt:'2026-12-19T00:00:00Z'};
     expect(validOwnerNotes([note])).toBe(true);
     expect(validOwnerNotes([note,note])).toBe(false);
     expect(validOwnerNotes([{...note,note:'x'.repeat(3001)}])).toBe(false);
