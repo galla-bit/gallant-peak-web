@@ -12,9 +12,9 @@ export function validSaleProducts(value){
     for(const [key,max] of [['name',150],['price',30],['quantity',20],['details',2000],['imageUrl',500]]){
       if(typeof p[key]!=='string'||p[key].length>max)return false;
     }
-    if(p.price!==''&&(!/^\\d+(\\.\\d{1,2})?$/.test(p.price)||!Number.isFinite(Number(p.price))))return false;
-    if(p.quantity!==''&&(!/^(0|[1-9]\\d*)$/.test(p.quantity)||!Number.isSafeInteger(Number(p.quantity))))return false;
-    if(p.imageUrl&&!/^\\/[a-zA-Z0-9/_\\-.]+$/.test(p.imageUrl))return false;
+    if(p.price!==''&&(!/^\d+(\.\d{1,2})?$/.test(p.price)||!Number.isFinite(Number(p.price))))return false;
+    if(p.quantity!==''&&(!/^(0|[1-9]\d*)$/.test(p.quantity)||!Number.isSafeInteger(Number(p.quantity))))return false;
+    if(p.imageUrl&&(!p.imageUrl.startsWith('/')||p.imageUrl.startsWith('//')||p.imageUrl.includes('?')||p.imageUrl.includes('#')))return false;
   }
   return true;
 }
