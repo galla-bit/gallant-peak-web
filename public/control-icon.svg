@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Gallant Peak Control</title>
+  <rect width="512" height="512" rx="104" fill="#090909"/>
+  <path d="M62 364V148h388" stroke="#b69d68" stroke-width="12" fill="none"/>
+  <path d="M65 148h382" stroke="#f1f0eb" stroke-width="6" fill="none"/>
+  <text x="256" y="330" fill="#f1f0eb" font-family="Georgia,serif" font-size="190" font-style="italic" font-weight="bold" letter-spacing="-19" text-anchor="middle">GP</text>
+  <path d="M92 390h328" stroke="#b69d68" stroke-width="12"/>
+</svg>
