@@ -39,7 +39,13 @@ function valid(value:unknown):value is Product[]{
   return value.every(p=>{if(!p||typeof p!=='object'||typeof p.id!=='string'||!p.id||ids.has(p.id))return false;ids.add(p.id);return ['name','price','quantity','details','imageUrl'].every(k=>typeof p[k]==='string')});
 }
 const storageKey=(category:Category)=>'gallant-peak-manual-sale-'+category+'-v1';
-function initial(category:Category):Product[]{try{const v=JSON.parse(localStorage.getItem(storageKey(category))||'null');if(valid(v))return v}catch{}return seeds[category]}
+function misfiled(value:Product[],category:Category){
+  if(!value.length)return false;
+  const other=category==='tcg'?'apparel':'tcg';
+  const otherIds=new Set(seeds[other].map(p=>p.id));
+  return value.every(p=>otherIds.has(p.id));
+}
+function initial(category:Category):Product[]{try{const v=JSON.parse(localStorage.getItem(storageKey(category))||'null');if(valid(v)&&!misfiled(v,category))return v}catch{}return seeds[category]}
 
 export function ManualSaleCatalog({category}:{category:Category}){
   const [products,setProducts]=useState<Product[]>(()=>initial(category));
@@ -56,7 +62,19 @@ export function ManualSaleCatalog({category}:{category:Category}){
     setState('Loading saved catalog');
     fetch('/api/admin/sale-catalog?category='+category,{credentials:'same-origin',signal:controller.signal,headers:{Accept:'application/json'}})
       .then(async r=>{if(!r.ok)throw Error('Cloudflare catalog unavailable');return r.json()})
-      .then(data=>{if(controller.signal.aborted)return;if(data.products!==null){if(!valid(data.products))throw Error('Saved catalog invalid');setProducts(data.products)}setRevision(data.revision);setApproval(data.approval);setDirty(false);setState(data.products===null?'Review seed list · save when ready':data.approval?'Approved manual catalog':'Saved to Cloudflare')})
+      .then(data=>{if(controller.signal.aborted)return;
+        if(data.products!==null){
+          if(!valid(data.products))throw Error('Saved catalog invalid');
+          if(misfiled(data.products,category)){
+            setProducts(seeds[category]);setRevision(data.revision);setApproval(null);setDirty(true);
+            setState('Wrong-category seed found in Cloudflare · review the corrected list, then save');
+            return;
+          }
+          setProducts(data.products);
+        }
+        setRevision(data.revision);setApproval(data.approval);setDirty(false);
+        setState(data.products===null?'Review seed list · save when ready':data.approval?'Approved manual catalog':'Saved to Cloudflare');
+      })
       .catch(e=>{if(!controller.signal.aborted)setState(e instanceof Error?e.message:'Cloudflare catalog unavailable')});
     return()=>controller.abort();
   },[category]);
