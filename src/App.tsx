@@ -19,7 +19,7 @@ const pageMetadata:Record<string,{title:string;description:string}>={
   '/tcg-hunt':{title:'TCG Hunt | Gallant Peak',description:'Explore Gallant Peak TCG Hunt for delayed, public-safe New Zealand retail availability.'},
   '/story':{title:'Our Story | Gallant Peak',description:'Read the Gallant Peak story, grounded in Whanganui, Aotearoa, courage, progress and community.'},
   '/contact':{title:'Contact | Gallant Peak',description:'Contact Gallant Peak for general enquiries, custom work, collaborations and business enquiries.'},
-  '/admin':{title:'Admin Preview | Gallant Peak',description:'Preview the Gallant Peak web admin information architecture. Production authentication is not connected.'},
+  '/admin':{title:'GP Control | Gallant Peak',description:'Private Gallant Peak catalog dashboard.'},
 };
 const notFoundMetadata={title:'Page Not Found | Gallant Peak',description:'The Gallant Peak page you requested could not be found.'};
 function Layout({children}:{children:React.ReactNode}){return <><a className="skip-link" href="#main-content" onClick={event=>{event.preventDefault();document.getElementById("main-content")?.focus();}}>Skip to content</a><header><Link className="brand" to="/">GP <span>GALLANT PEAK</span></Link><nav>{nav.map(([n,p])=><NavLink key={p} to={p}>{n}</NavLink>)}</nav></header>{children}<footer><b>GALLANT PEAK</b><p>Whanganui, Aotearoa · Apparel · Custom · Community</p><small>© 2026 Gallant Peak Limited</small></footer></>}
