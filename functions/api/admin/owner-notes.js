@@ -5,7 +5,7 @@ export function validOwnerNotes(value){
   if(!Array.isArray(value)||value.length>100)return false;
   const ids=new Set();
   for(const note of value){
-    if(!note||typeof note.id!=='string'||!note.id||note.id.length>80||ids.has(note.id)||typeof note.workerName!=='string'||note.workerName.length>150||!['shop','discoveries'].includes(note.area)||!['product','drop','watch','general'].includes(note.targetType)||typeof note.targetId!=='string'||note.targetId.length>80||typeof note.note!=='string'||note.note.length>3000||typeof note.updatedAt!=='string'||note.updatedAt.length>40||note.expiresAt!==undefined&&(typeof note.expiresAt!=='string'||note.expiresAt.length>40))return false;
+    if(!note||typeof note.id!=='string'||!note.id||note.id.length>80||ids.has(note.id)||typeof note.workerName!=='string'||note.workerName.length>150||note.workerEmail!==undefined&&(typeof note.workerEmail!=='string'||note.workerEmail.length>254)||note.workerEmail&& !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(note.workerEmail)||!['shop','discoveries'].includes(note.area)||!['product','drop','watch','general'].includes(note.targetType)||typeof note.targetId!=='string'||note.targetId.length>80||typeof note.note!=='string'||note.note.length>3000||typeof note.updatedAt!=='string'||note.updatedAt.length>40||note.expiresAt!==undefined&&(typeof note.expiresAt!=='string'||note.expiresAt.length>40))return false;
     ids.add(note.id);
   }
   return true;
@@ -33,7 +33,7 @@ export async function onRequestPut({request,env}){
   const previous=new Map((prior?JSON.parse(prior.payload):[]).map(note=>[note.id,note]));
   const notes=body.notes.map(note=>{
     const old=previous.get(note.id);
-    const same=old&&['workerName','area','targetType','targetId','note'].every(field=>old[field]===note[field]);
+    const same=old&&['workerName','workerEmail','area','targetType','targetId','note'].every(field=>old[field]===note[field]);
     const expiresAt=same?old.expiresAt:new Date(Date.now()+48*60*60*1000).toISOString();
     return {...note,updatedAt:same?old.updatedAt:now,expiresAt};
   }).filter(note=>Date.parse(note.expiresAt)>Date.now());
