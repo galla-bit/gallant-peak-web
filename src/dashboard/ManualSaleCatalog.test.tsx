@@ -8,6 +8,7 @@ beforeEach(()=>{cleanup();localStorage.clear()});
 
 it('keeps TCG sale inventory distinct when switching from apparel',()=>{
   render(<MemoryRouter><DashboardPreview/></MemoryRouter>);
+  fireEvent.click(screen.getByRole('button',{name:/Website/}));
   fireEvent.click(screen.getByRole('button',{name:'Apparel products'}));
   expect(screen.getByText('Gallant Peak white heavyweight tee')).toBeTruthy();
   fireEvent.click(screen.getByRole('button',{name:'TCG products for sale'}));
@@ -25,6 +26,7 @@ it('repairs a wrong-category seed previously copied into TCG device storage',()=
     {id:'white-heavyweight-tee',name:'Gallant Peak white heavyweight tee',price:'80',quantity:'',details:'',imageUrl:''},
   ]));
   render(<MemoryRouter><DashboardPreview/></MemoryRouter>);
+  fireEvent.click(screen.getByRole('button',{name:/Website/}));
   fireEvent.click(screen.getByRole('button',{name:'TCG products for sale'}));
   expect(screen.getByText('30th Celebrations ETB')).toBeTruthy();
   expect(screen.queryByText('Gallant Peak white heavyweight tee')).toBeNull();
