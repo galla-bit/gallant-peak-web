@@ -1,13 +1,13 @@
-import {json,owner,sameOrigin,validCatalog} from '../../_lib/access.js';
+import {json,shopAdmin,sameOrigin,validCatalog} from '../../_lib/access.js';
 const headers={'cache-control':'no-store'};
 export async function onRequestGet({request,env}){
-  const actor=await owner(request,env);if(!actor)return json(403,{error:'Owner sign-in required'});
+  const actor=await shopAdmin(request,env);if(!actor)return json(403,{error:'Owner sign-in required'});
   if(!env.DROPS_DB)return json(503,{error:'Database not configured'});
   const row=await env.DROPS_DB.prepare("SELECT revision,payload,updated_at FROM catalog_drafts WHERE id='main'").first();
   return json(200,{revision:row?.revision??0,drops:row?JSON.parse(row.payload):null,updatedAt:row?.updated_at??null});
 }
 export async function onRequestPut({request,env}){
-  const actor=await owner(request,env);if(!actor)return json(403,{error:'Owner sign-in required'});
+  const actor=await shopAdmin(request,env);if(!actor)return json(403,{error:'Owner sign-in required'});
   if(!sameOrigin(request))return json(403,{error:'Invalid origin'});
   if(!env.DROPS_DB)return json(503,{error:'Database not configured'});
   if(!request.headers.get('content-type')?.startsWith('application/json'))return json(415,{error:'JSON required'});
