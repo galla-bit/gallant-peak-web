@@ -1,8 +1,8 @@
-import {json,owner,sameOrigin} from '../../_lib/access.js';
+import {json,shopAdmin,sameOrigin} from '../../_lib/access.js';
 import {kinds,validRows} from './site-settings.js';
 
 export async function onRequestPost({request,env}){
-  const actor=await owner(request,env);if(!actor)return json(403,{error:'Owner sign-in required'});
+  const actor=await shopAdmin(request,env);if(!actor)return json(403,{error:'Owner sign-in required'});
   if(!sameOrigin(request))return json(403,{error:'Invalid origin'});
   if(!env.DROPS_DB)return json(503,{error:'Database not configured'});
   if(!request.headers.get('content-type')?.startsWith('application/json'))return json(415,{error:'JSON required'});
