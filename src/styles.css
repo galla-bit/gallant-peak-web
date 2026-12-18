@@ -138,3 +138,19 @@
 .dashboard .drop-settings button{display:block;width:100%;text-align:left;border:0;background:none;padding:12px;font-size:12px}
 .dashboard .drop-settings button:hover,.dashboard .drop-settings button:focus-visible{background:#3a3a3a}
 @media(max-width:560px){.drop-list li{align-items:flex-start;padding:15px;gap:10px}.drop-list-details{flex:1}.drop-settings>div{width:155px}}
+
+/* Manually entered sale products, separate from live TCG stock intelligence. */
+.manual-sale>p{max-width:800px;color:#aaa;line-height:1.65}
+.manual-sale-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:20px 0;margin:24px 0;border-block:1px solid #333}
+.manual-sale-actions span{color:#bbb;font-size:12px;margin-right:auto}
+.manual-sale-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.manual-sale-list li{border:1px solid #3d3d3d;background:#151515}
+.manual-sale-list summary{cursor:pointer;display:flex;justify-content:space-between;gap:18px;align-items:center;padding:20px;min-height:60px}
+.manual-sale-list summary::marker{color:#b69d68}
+.manual-sale-list summary strong{font-size:16px;line-height:1.4}
+.manual-sale-list summary span{color:#aaa;font-size:12px;text-align:right;line-height:1.4}
+.manual-sale-list summary:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.manual-sale-fields{border-top:1px solid #3d3d3d;padding:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px}
+.manual-sale-fields label{min-width:0;margin-bottom:12px}
+.manual-sale-fields button{justify-self:start}
+@media(max-width:700px){.manual-sale-list summary{align-items:flex-start;flex-direction:column;gap:6px}.manual-sale-list summary span{text-align:left}.manual-sale-fields{grid-template-columns:1fr}}
