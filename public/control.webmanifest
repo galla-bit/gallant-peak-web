@@ -1,0 +1,25 @@
+{
+  "id": "/gp-control",
+  "name": "Gallant Peak Control",
+  "short_name": "GP Control",
+  "description": "Private Gallant Peak owner dashboard",
+  "start_url": "/#/admin",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#090909",
+  "icons": [
+    {
+      "src": "/control-artwork-icon-v2.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/control-artwork-icon-v2.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
