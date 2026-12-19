@@ -4,9 +4,16 @@ import {validWatchDrafts,onRequestGet,onRequestPut} from './api/admin/gd-watches
 import {validOwnerNotes,activeNotes,onRequestGet as getNotes,onRequestPut as putNotes} from './api/admin/owner-notes.js';
 import {onRequestGet as getWorkerNotes} from './api/admin/worker-notes.js';
 import {onRequestGet as getActivity} from './api/admin/owner-activity.js';
+import {configuredWorkers} from './api/admin/session.js';
 
 const env={OWNER_EMAILS:'Gallantpeak26@gmail.com,gatorway344@gmail.com',SHOP_ADMIN_EMAILS:'shop@example.com',DISCOVERIES_DEVELOPER_EMAILS:'dev@example.com'};
 describe('admin role separation',()=>{
+  it('lists worker management areas once and excludes owner identities',()=>{
+    expect(configuredWorkers({...env,SHOP_ADMIN_EMAILS:'shop@example.com,DEV@example.com,Gallantpeak26@gmail.com',DISCOVERIES_DEVELOPER_EMAILS:'dev@example.com,dev@example.com'})).toEqual([
+      {email:'dev@example.com',areas:['shop','discoveries']},
+      {email:'shop@example.com',areas:['shop']},
+    ]);
+  });
   it('gives owners both workspaces and isolates shop/developer allowlists',()=>{
     expect(roleForEmail('GALLANTPEAK26@gmail.com',env)).toMatchObject({owner:true,shop:true,discoveries:true});
     expect(roleForEmail('shop@example.com',env)).toMatchObject({owner:false,shop:true,discoveries:false});
