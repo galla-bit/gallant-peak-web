@@ -13,6 +13,18 @@ export function roleForEmail(email,env){
   return shop||discoveries?{email:normalized,owner:isOwner,shop,discoveries}:null;
 }
 
+export async function approvedRoleForEmail(email,env){
+  const configured=roleForEmail(email,env);
+  if(configured?.owner)return configured;
+  if(!env.DROPS_DB)return configured;
+  try{
+    const row=await env.DROPS_DB.prepare("SELECT payload FROM catalog_drafts WHERE id='operator-roles'").first();
+    if(!row)return configured;
+    const entry=JSON.parse(row.payload).find(item=>item.email===email.toLowerCase());
+    return entry?{email:email.toLowerCase(),owner:false,shop:entry.areas.includes('shop'),discoveries:entry.areas.includes('discoveries')}:null;
+  }catch{return null}
+}
+
 export async function operator(request,env){
   const token=request.headers.get('Cf-Access-Jwt-Assertion');
   const domain=env.ACCESS_TEAM_DOMAIN;
@@ -23,14 +35,14 @@ export async function operator(request,env){
   try{
     const header=decode(parts[0]),claims=decode(parts[1]);
     const issuer='https://'+domain.replace(/^https?:\/\//,'').replace(/\/$/,'');
-    if(header.alg!=='RS256'||!header.kid||claims.iss!==issuer||!Array.isArray(claims.aud)||!claims.aud.includes(audience)||typeof claims.email!=='string'||!roleForEmail(claims.email,env)||typeof claims.exp!=='number'||claims.exp<=Date.now()/1000)return null;
+    if(header.alg!=='RS256'||!header.kid||claims.iss!==issuer||!Array.isArray(claims.aud)||!claims.aud.includes(audience)||typeof claims.email!=='string'||typeof claims.exp!=='number'||claims.exp<=Date.now()/1000)return null;
     const keys=await fetch(issuer+'/cdn-cgi/access/certs',{cf:{cacheTtl:300}}).then(r=>r.ok?r.json():null);
     const jwk=keys?.keys?.find(k=>k.kid===header.kid&&k.kty==='RSA');
     if(!jwk)return null;
     const key=await crypto.subtle.importKey('jwk',jwk,{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['verify']);
     const bytes=Uint8Array.from(atob(parts[2].replace(/-/g,'+').replace(/_/g,'/').padEnd(Math.ceil(parts[2].length/4)*4,'=')),c=>c.charCodeAt(0));
     const data=new TextEncoder().encode(parts[0]+'.'+parts[1]);
-    return await crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,bytes,data)?roleForEmail(claims.email,env):null;
+    return await crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,bytes,data)?await approvedRoleForEmail(claims.email,env):null;
   }catch{return null}
 }
 export async function owner(request,env){const role=await operator(request,env);return role?.owner?role.email:null}
